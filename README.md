@@ -1,50 +1,121 @@
-# Welcome to your Expo app 👋
+# Under the Hood AR ML - Real-time Frame Classification
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+This Expo project demonstrates real-time image classification using Nitro Modules and ExecuTorch for on-device machine learning inference.
 
-## Get started
+## Features
 
-1. Install dependencies
+- **Real-time Frame Classification**: Streams camera frames and classifies them using ExecuTorch
+- **Nitro Modules Integration**: Uses React Native Nitro Modules for high-performance native bindings
+- **Cross-platform Support**: Works on both iOS and Android
+- **Type-safe APIs**: Full TypeScript support with generated type definitions
 
-   ```bash
-   npm install
-   ```
+## Project Structure
 
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+├── app/                           # Expo App Router pages/components
+│   ├── (tabs)/
+│   │   └── index.tsx             # Main app with frame classification
+├── components/
+│   ├── FrameStreamer.tsx         # Camera frame capture and streaming
+│   └── ClassificationOverlay.tsx # Real-time classification results display
+├── modules/                       # Custom Nitro module code
+│   ├── FrameClassifier.nitro.ts  # Nitro TS interface definition
+│   ├── ios/                      # iOS native implementation
+│   │   └── FrameClassifier.swift
+│   └── android/                  # Android native implementation
+│       └── FrameClassifierModule.kt
+├── nitro.json                    # Nitro configuration
+├── metro.config.js               # Metro bundler configuration
+└── package.json
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Setup Instructions
 
-## Learn more
+### 1. Install Dependencies
 
-To learn more about developing your project with Expo, look at the following resources:
+```bash
+npm install
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### 2. Prebuild the Project
 
-## Join the community
+Generate native iOS and Android folders:
 
-Join our community of developers creating universal apps.
+```bash
+# For both platforms
+npm run prebuild
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+# Or for specific platforms
+npm run prebuild:ios
+npm run prebuild:android
+```
+
+### 3. Generate Nitro Bindings
+
+After prebuild, generate the native bindings:
+
+```bash
+npm run nitro-codegen
+```
+
+### 4. Run the App
+
+```bash
+# iOS
+npm run run:ios
+
+# Android
+npm run run:android
+```
+
+## How It Works
+
+1. **FrameStreamer Component**: Captures frames from the device camera every 500ms
+2. **FrameClassifier Module**: Native module that processes images using ExecuTorch
+3. **ClassificationOverlay**: Displays real-time classification results with confidence scores
+4. **Nitro Integration**: Provides high-performance bridge between React Native and native code
+
+## Current Implementation
+
+- **Mock Classification**: Currently returns placeholder results ("mock_object" with 85% confidence)
+- **ExecuTorch Ready**: Native code structure is ready for real model integration
+- **Performance Optimized**: Uses background threads and minimal bridge calls
+
+## Next Steps
+
+1. **Add Real Model**: Replace mock logic with actual ExecuTorch model loading and inference
+2. **Model Optimization**: Implement model quantization and optimization for mobile
+3. **Performance Tuning**: Adjust frame capture frequency and image quality based on device performance
+4. **Error Handling**: Add robust error handling for model loading and inference failures
+
+## Dependencies
+
+- `react-native-nitro-modules`: High-performance native module system
+- `react-native-executorch`: ExecuTorch runtime for mobile
+- `expo-camera`: Camera access and frame capture
+- `expo-media-library`: Media file access
+
+## Troubleshooting
+
+### Common Issues
+
+1. **Prebuild Errors**: Ensure you have Xcode (iOS) and Android Studio (Android) properly configured
+2. **Camera Permissions**: Grant camera permissions when prompted
+3. **Native Build Issues**: Clean and rebuild after making changes to native code
+
+### Development Commands
+
+```bash
+# Clean and rebuild
+npm run reset-project
+npm run prebuild
+npm run nitro-codegen
+
+# Run with specific platform
+expo run:ios --device
+expo run:android --device
+```
+
+## License
+
+This project is part of the "Under the Hood AR ML" series exploring real-time machine learning on mobile devices.

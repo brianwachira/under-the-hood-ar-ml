@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["FrameClassifierModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.frameclassifier.FrameClassifierModule"]
+  }
+}

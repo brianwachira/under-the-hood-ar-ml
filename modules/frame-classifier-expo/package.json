@@ -1,0 +1,39 @@
+{
+  "name": "expo-frame-classifier",
+  "version": "0.7.2",
+  "description": "Expo module for image classification using ExecuTorch",
+  "main": "index.ts",
+  "scripts": {
+    "test": "jest",
+    "build": "expo-module build",
+    "clean": "expo-module clean",
+    "test:android": "expo-module test --platform android",
+    "test:ios": "expo-module test --platform ios",
+    "test:web": "expo-module test --platform web"
+  },
+  "keywords": [
+    "expo",
+    "react-native",
+    "image-classification",
+    "executorch",
+    "machine-learning"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/expo-frame-classifier.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/expo-frame-classifier/issues"
+  },
+  "author": "Your Name",
+  "license": "MIT",
+  "jest": {
+    "preset": "expo-module-scripts/ios"
+  },
+  "devDependencies": {
+    "expo-module-scripts": "~4.1.10"
+  },
+  "peerDependencies": {
+    "expo": "*"
+  }
+}

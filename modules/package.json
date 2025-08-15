@@ -1,0 +1,35 @@
+{
+  "name": "react-native-frame-classifier",
+  "version": "1.0.0",
+  "description": "React Native module for image classification using ExecuTorch",
+  "main": "index.js",
+  "homepage": "https://github.com/yourusername/react-native-frame-classifier",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "react-native",
+    "image-classification",
+    "executorch",
+    "machine-learning"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "peerDependencies": {
+    "react-native": ">=0.60.0"
+  },
+  "react-native": {
+    "android": {
+      "package": "com.framebasedclassifier.FrameClassifierPackage"
+    },
+    "ios": {
+      "podspec": "FrameClassifier.podspec"
+    }
+  },
+  "files": [
+    "android/src/main/java/com/framebasedclassifier/*.kt",
+    "ios/*.swift",
+    "*.ts",
+    "*.js"
+  ]
+}
