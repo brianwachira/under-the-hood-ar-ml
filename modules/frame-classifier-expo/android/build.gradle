@@ -36,8 +36,28 @@ android {
   defaultConfig {
     versionCode 1
     versionName "0.7.2"
+    
+    // CMake configuration for C++ compilation
+    externalNativeBuild {
+      cmake {
+        cppFlags "-std=c++17"
+        arguments "-DANDROID_STL=c++_shared"
+      }
+    }
   }
+  
   lintOptions {
     abortOnError false
   }
+  
+  // CMake build configuration
+  externalNativeBuild {
+    cmake {
+      path "../CMakeLists.txt"
+      version "3.18.1"
+    }
+  }
+  
+  // NDK configuration
+  ndkVersion "25.1.8937393"
 }

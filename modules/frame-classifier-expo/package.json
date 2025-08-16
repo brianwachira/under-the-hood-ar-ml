@@ -31,7 +31,8 @@
     "preset": "expo-module-scripts/ios"
   },
   "devDependencies": {
-    "expo-module-scripts": "~4.1.10"
+    "expo-module-scripts": "~4.1.10",
+    "cmake-js": "^7.2.1"
   },
   "peerDependencies": {
     "expo": "*"

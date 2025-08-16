@@ -1,0 +1,27 @@
+[
+{
+  "directory": "/Users/brianwachira/Documents/personal/under-the-hood-ar-ml/modules/frame-classifier-expo/android/.cxx/Debug/5kd4kx3c/x86",
+  "command": "/Users/brianwachira/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=i686-none-linux-android24 --sysroot=/Users/brianwachira/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dexpo_frame_classifier_EXPORTS -I../../../../../src/cpp -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=c++17 -fno-limit-debug-info  -fPIC -std=gnu++17 -o CMakeFiles/expo-frame-classifier.dir/src/cpp/ExecutorchWrapper.cpp.o -c /Users/brianwachira/Documents/personal/under-the-hood-ar-ml/modules/frame-classifier-expo/src/cpp/ExecutorchWrapper.cpp",
+  "file": "/Users/brianwachira/Documents/personal/under-the-hood-ar-ml/modules/frame-classifier-expo/src/cpp/ExecutorchWrapper.cpp"
+},
+{
+  "directory": "/Users/brianwachira/Documents/personal/under-the-hood-ar-ml/modules/frame-classifier-expo/android/.cxx/Debug/5kd4kx3c/x86",
+  "command": "/Users/brianwachira/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=i686-none-linux-android24 --sysroot=/Users/brianwachira/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dexpo_frame_classifier_EXPORTS -I../../../../../src/cpp -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=c++17 -fno-limit-debug-info  -fPIC -std=gnu++17 -o CMakeFiles/expo-frame-classifier.dir/src/cpp/ExecutorchHybridWrapper.cpp.o -c /Users/brianwachira/Documents/personal/under-the-hood-ar-ml/modules/frame-classifier-expo/src/cpp/ExecutorchHybridWrapper.cpp",
+  "file": "/Users/brianwachira/Documents/personal/under-the-hood-ar-ml/modules/frame-classifier-expo/src/cpp/ExecutorchHybridWrapper.cpp"
+},
+{
+  "directory": "/Users/brianwachira/Documents/personal/under-the-hood-ar-ml/modules/frame-classifier-expo/android/.cxx/Debug/5kd4kx3c/x86",
+  "command": "/Users/brianwachira/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=i686-none-linux-android24 --sysroot=/Users/brianwachira/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dexpo_frame_classifier_EXPORTS -I../../../../../src/cpp -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=c++17 -fno-limit-debug-info  -fPIC -std=gnu++17 -o CMakeFiles/expo-frame-classifier.dir/src/cpp/ExecutorchIntegration.cpp.o -c /Users/brianwachira/Documents/personal/under-the-hood-ar-ml/modules/frame-classifier-expo/src/cpp/ExecutorchIntegration.cpp",
+  "file": "/Users/brianwachira/Documents/personal/under-the-hood-ar-ml/modules/frame-classifier-expo/src/cpp/ExecutorchIntegration.cpp"
+},
+{
+  "directory": "/Users/brianwachira/Documents/personal/under-the-hood-ar-ml/modules/frame-classifier-expo/android/.cxx/Debug/5kd4kx3c/x86",
+  "command": "/Users/brianwachira/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=i686-none-linux-android24 --sysroot=/Users/brianwachira/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dexpo_frame_classifier_EXPORTS -I../../../../../src/cpp -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=c++17 -fno-limit-debug-info  -fPIC -std=gnu++17 -o CMakeFiles/expo-frame-classifier.dir/src/cpp/SimpleTensor.cpp.o -c /Users/brianwachira/Documents/personal/under-the-hood-ar-ml/modules/frame-classifier-expo/src/cpp/SimpleTensor.cpp",
+  "file": "/Users/brianwachira/Documents/personal/under-the-hood-ar-ml/modules/frame-classifier-expo/src/cpp/SimpleTensor.cpp"
+},
+{
+  "directory": "/Users/brianwachira/Documents/personal/under-the-hood-ar-ml/modules/frame-classifier-expo/android/.cxx/Debug/5kd4kx3c/x86",
+  "command": "/Users/brianwachira/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=i686-none-linux-android24 --sysroot=/Users/brianwachira/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dexpo_frame_classifier_EXPORTS -I../../../../../src/cpp -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=c++17 -fno-limit-debug-info  -fPIC -std=gnu++17 -o CMakeFiles/expo-frame-classifier.dir/android/src/main/cpp/FrameClassifierHybridJNI.cpp.o -c /Users/brianwachira/Documents/personal/under-the-hood-ar-ml/modules/frame-classifier-expo/android/src/main/cpp/FrameClassifierHybridJNI.cpp",
+  "file": "/Users/brianwachira/Documents/personal/under-the-hood-ar-ml/modules/frame-classifier-expo/android/src/main/cpp/FrameClassifierHybridJNI.cpp"
+}
+]

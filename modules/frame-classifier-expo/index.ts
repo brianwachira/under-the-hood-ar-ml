@@ -1,5 +1,6 @@
-// Reexport the native module. On web, it will be resolved to FrameClassifierModule.web.ts
-// and on native platforms to FrameClassifierModule.ts
-export * from './src/FrameClassifier.types';
-export { default } from './src/FrameClassifierModule';
+export { default as FrameClassifierModule } from './src/FrameClassifierModule';
+export type {
+    AvailableBackends,
+    Backend, BackendSwitchResult, ClassificationResult, InitializationResult, ModelLoadResult
+} from './src/FrameClassifierModule';
 

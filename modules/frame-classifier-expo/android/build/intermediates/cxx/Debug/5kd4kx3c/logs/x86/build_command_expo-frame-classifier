@@ -1,0 +1,4 @@
+/Users/brianwachira/Library/Android/sdk/cmake/3.18.1/bin/ninja \
+  -C \
+  /Users/brianwachira/Documents/personal/under-the-hood-ar-ml/modules/frame-classifier-expo/android/.cxx/Debug/5kd4kx3c/x86 \
+  expo-frame-classifier

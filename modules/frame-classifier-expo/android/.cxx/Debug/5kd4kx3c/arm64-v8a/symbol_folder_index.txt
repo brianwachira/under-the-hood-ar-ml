@@ -1,0 +1,1 @@
+/Users/brianwachira/Documents/personal/under-the-hood-ar-ml/modules/frame-classifier-expo/android/build/intermediates/cxx/Debug/5kd4kx3c/obj/arm64-v8a

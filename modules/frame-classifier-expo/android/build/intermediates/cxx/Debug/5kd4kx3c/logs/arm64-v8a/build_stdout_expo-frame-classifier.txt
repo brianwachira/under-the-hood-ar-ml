@@ -1,0 +1,52 @@
+ninja: Entering directory `/Users/brianwachira/Documents/personal/under-the-hood-ar-ml/modules/frame-classifier-expo/android/.cxx/Debug/5kd4kx3c/arm64-v8a'
+[1/6] Building CXX object CMakeFiles/expo-frame-classifier.dir/android/src/main/cpp/FrameClassifierHybridJNI.cpp.o
+[2/6] Building CXX object CMakeFiles/expo-frame-classifier.dir/src/cpp/SimpleTensor.cpp.o
+[3/6] Building CXX object CMakeFiles/expo-frame-classifier.dir/src/cpp/ExecutorchWrapper.cpp.o
+../../../../../src/cpp/ExecutorchWrapper.cpp:45:55: warning: implicit conversion from 'int' to 'float' changes value from 2147483647 to 2147483648 [-Wimplicit-const-int-float-conversion]
+            weights[i] = static_cast<float>(rand()) / RAND_MAX * 0.1f; // Small random weights
+                                                    ~ ^~~~~~~~
+/Users/brianwachira/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/stdlib.h:132:18: note: expanded from macro 'RAND_MAX'
+#define RAND_MAX 0x7fffffff
+                 ^~~~~~~~~~
+../../../../../src/cpp/ExecutorchWrapper.cpp:118:44: warning: implicit conversion from 'int' to 'float' changes value from 2147483647 to 2147483648 [-Wimplicit-const-int-float-conversion]
+        val = static_cast<float>(rand()) / RAND_MAX;
+                                         ~ ^~~~~~~~
+/Users/brianwachira/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/stdlib.h:132:18: note: expanded from macro 'RAND_MAX'
+#define RAND_MAX 0x7fffffff
+                 ^~~~~~~~~~
+../../../../../src/cpp/ExecutorchWrapper.cpp:150:60: warning: implicit conversion from 'int' to 'float' changes value from 2147483647 to 2147483648 [-Wimplicit-const-int-float-conversion]
+            output[i] = sum + static_cast<float>(rand()) / RAND_MAX * 0.1f; // Add some randomness
+                                                         ~ ^~~~~~~~
+/Users/brianwachira/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/stdlib.h:132:18: note: expanded from macro 'RAND_MAX'
+#define RAND_MAX 0x7fffffff
+                 ^~~~~~~~~~
+3 warnings generated.
+[4/6] Building CXX object CMakeFiles/expo-frame-classifier.dir/src/cpp/ExecutorchHybridWrapper.cpp.o
+../../../../../src/cpp/ExecutorchHybridWrapper.cpp:159:55: warning: implicit conversion from 'int' to 'float' changes value from 2147483647 to 2147483648 [-Wimplicit-const-int-float-conversion]
+            weights[i] = static_cast<float>(rand()) / RAND_MAX * 0.1f;
+                                                    ~ ^~~~~~~~
+/Users/brianwachira/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/stdlib.h:132:18: note: expanded from macro 'RAND_MAX'
+#define RAND_MAX 0x7fffffff
+                 ^~~~~~~~~~
+../../../../../src/cpp/ExecutorchHybridWrapper.cpp:247:60: warning: implicit conversion from 'int' to 'float' changes value from 2147483647 to 2147483648 [-Wimplicit-const-int-float-conversion]
+            output[i] = sum + static_cast<float>(rand()) / RAND_MAX * 0.1f;
+                                                         ~ ^~~~~~~~
+/Users/brianwachira/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/stdlib.h:132:18: note: expanded from macro 'RAND_MAX'
+#define RAND_MAX 0x7fffffff
+                 ^~~~~~~~~~
+../../../../../src/cpp/ExecutorchHybridWrapper.cpp:361:44: warning: implicit conversion from 'int' to 'float' changes value from 2147483647 to 2147483648 [-Wimplicit-const-int-float-conversion]
+        val = static_cast<float>(rand()) / RAND_MAX;
+                                         ~ ^~~~~~~~
+/Users/brianwachira/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/stdlib.h:132:18: note: expanded from macro 'RAND_MAX'
+#define RAND_MAX 0x7fffffff
+                 ^~~~~~~~~~
+3 warnings generated.
+[5/6] Building CXX object CMakeFiles/expo-frame-classifier.dir/src/cpp/ExecutorchIntegration.cpp.o
+../../../../../src/cpp/ExecutorchIntegration.cpp:208:61: warning: implicit conversion from 'int' to 'float' changes value from 2147483647 to 2147483648 [-Wimplicit-const-int-float-conversion]
+            output_data[i] += (static_cast<float>(rand()) / RAND_MAX - 0.5f) * 0.1f;
+                                                          ~ ^~~~~~~~
+/Users/brianwachira/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/stdlib.h:132:18: note: expanded from macro 'RAND_MAX'
+#define RAND_MAX 0x7fffffff
+                 ^~~~~~~~~~
+1 warning generated.
+[6/6] Linking CXX shared library lib/libexpo-frame-classifier.so

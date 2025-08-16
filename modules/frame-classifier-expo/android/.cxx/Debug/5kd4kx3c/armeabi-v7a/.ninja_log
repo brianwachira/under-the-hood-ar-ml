@@ -1,0 +1,7 @@
+# ninja log v5
+2	378	1755329252	CMakeFiles/expo-frame-classifier.dir/android/src/main/cpp/FrameClassifierHybridJNI.cpp.o	a2bdbe693285a5c
+1	386	1755329252	CMakeFiles/expo-frame-classifier.dir/src/cpp/SimpleTensor.cpp.o	87c5cdfca467ac7b
+0	612	1755329253	CMakeFiles/expo-frame-classifier.dir/src/cpp/ExecutorchWrapper.cpp.o	55378a2b811c177d
+1	612	1755329253	CMakeFiles/expo-frame-classifier.dir/src/cpp/ExecutorchHybridWrapper.cpp.o	4884ee28d041272a
+1	693	1755329253	CMakeFiles/expo-frame-classifier.dir/src/cpp/ExecutorchIntegration.cpp.o	a4c239f8ba2f4423
+693	789	1755329253	lib/libexpo-frame-classifier.so	c0bb6a43c719048a

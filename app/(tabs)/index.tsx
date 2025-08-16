@@ -1,26 +1,11 @@
-import { useState } from 'react';
 import { StyleSheet, View } from 'react-native';
+import ImageClassifier from '../components/ImageClassifier';
 
-import ClassificationOverlay from '@/components/ClassificationOverlay';
-import FrameStreamer from '@/components/FrameStreamer';
-import { ClassificationResult } from '@/modules/frame-classifier-expo/src/FrameClassifier.types';
 
 export default function HomeScreen() {
-  const [classificationResult, setClassificationResult] = useState<ClassificationResult | null>(null);
-  const [hasResult, setHasResult] = useState(false);
-
-  const handleClassificationResult = (result: ClassificationResult) => {
-    setClassificationResult(result);
-    setHasResult(true);
-  };
-
   return (
     <View style={styles.container}>
-      <FrameStreamer onClassificationResult={handleClassificationResult} />
-      <ClassificationOverlay 
-        result={classificationResult} 
-        isVisible={hasResult} 
-      />
+      <ImageClassifier />
     </View>
   );
 }

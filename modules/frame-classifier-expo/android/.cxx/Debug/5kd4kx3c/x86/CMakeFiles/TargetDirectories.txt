@@ -1,0 +1,3 @@
+/Users/brianwachira/Documents/personal/under-the-hood-ar-ml/modules/frame-classifier-expo/android/.cxx/Debug/5kd4kx3c/x86/CMakeFiles/rebuild_cache.dir
+/Users/brianwachira/Documents/personal/under-the-hood-ar-ml/modules/frame-classifier-expo/android/.cxx/Debug/5kd4kx3c/x86/CMakeFiles/edit_cache.dir
+/Users/brianwachira/Documents/personal/under-the-hood-ar-ml/modules/frame-classifier-expo/android/.cxx/Debug/5kd4kx3c/x86/CMakeFiles/expo-frame-classifier.dir

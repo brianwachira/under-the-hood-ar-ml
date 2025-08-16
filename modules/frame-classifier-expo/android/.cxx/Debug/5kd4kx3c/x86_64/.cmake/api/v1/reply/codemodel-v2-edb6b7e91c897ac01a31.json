@@ -1,0 +1,59 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.6.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "expo-frame-classifier",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "expo-frame-classifier::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-expo-frame-classifier-Debug-a5aa343eec200908d62d.json",
+					"name" : "expo-frame-classifier",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/brianwachira/Documents/personal/under-the-hood-ar-ml/modules/frame-classifier-expo/android/.cxx/Debug/5kd4kx3c/x86_64",
+		"source" : "/Users/brianwachira/Documents/personal/under-the-hood-ar-ml/modules/frame-classifier-expo"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 1
+	}
+}

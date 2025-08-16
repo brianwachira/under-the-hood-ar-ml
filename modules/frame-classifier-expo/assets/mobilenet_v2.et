@@ -1,0 +1,45 @@
+# MobileNet V2 ExecuTorch Model
+# This is a placeholder for testing
+# In practice, this would be a compiled .et file
+
+MODEL_INFO:
+  name: "MobileNetV2"
+  version: "1.0.0"
+  description: "MobileNet V2 for image classification"
+  architecture: "mobilenet_v2"
+  input_shape: [1, 3, 224, 224]
+  output_shape: [1, 1000]
+  num_parameters: 3500000
+
+WEIGHTS:
+  - name: "conv1"
+    shape: [32, 3, 3, 3]
+    type: "float32"
+    
+  - name: "conv2"
+    shape: [64, 32, 3, 3]
+    type: "float32"
+    
+  - name: "conv3"
+    shape: [128, 64, 3, 3]
+    type: "float32"
+    
+  - name: "conv4"
+    shape: [256, 128, 3, 3]
+    type: "float32"
+    
+  - name: "conv5"
+    shape: [512, 256, 3, 3]
+    type: "float32"
+    
+  - name: "fc"
+    shape: [1000, 512, 1, 1]
+    type: "float32"
+
+METADATA:
+  labels_file: "imagenet_labels.txt"
+  preprocessing: "normalize_imagenet"
+  quantization: "none"
+  target_device: "cpu"
+  model_size_mb: 14.0
+  flops: 300000000
